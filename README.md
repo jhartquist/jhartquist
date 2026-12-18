@@ -6,7 +6,8 @@ at TakeOne. My MS thesis at Cal Poly was on
 [real-time polyphonic guitar transcription](https://www.youtube.com/watch?v=nt_kMxCK78I).
 
 Recent personal projects include [real-time audio analysis](https://github.com/jhartquist/resonators),
-[porting ML models to Rust](https://github.com/jhartquist/candle-pitch), and AI
+[porting ML models to Rust](https://github.com/jhartquist/candle-pitch), a
+[Rust SDK for TypeSafe's Jev](https://github.com/jhartquist/system2), and AI
 coding agent [tooling](https://github.com/jhartquist/groxide) and
 [orchestration](https://github.com/jhartquist/rloop).
 
@@ -19,13 +20,12 @@ at [johnhartquist.com](https://johnhartquist.com).
 - **Editors**: Neovim & Zed
 - **Terminal**: WezTerm with `zsh` & `herdr`
 - **Notes**: Obsidian
-- **Version control**: `jj` & `git`
-- **AI assistance**: Claude Code & [`rloop`](https://github.com/jhartquist/rloop)
-- **Hardware**: M2 Max MacBook Pro & RTX 3090 desktop
+- **AI assistance**: [T3 Code](https://t3.codes) & Claude Code
+- **Hardware**: M6 Mac mini, Dell XPS 13 (Omarchy) & RTX 3090 desktop
 - **Display**: Dell AW3418DW
 - **Keyboard**: Logitech MX Keys Mini
 - **Mouse**: Logitech MX Master 3S
-- **Aesthetics**: Gruvbox & `Berkeley Mono`
+- **Theme**: Gruvbox & `Berkeley Mono`
 
 ## Open to roles
 
